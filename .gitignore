@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# 密钥 / 环境
+.env
+
+# 生成的简历文件不应入库
+output/
+*.docx
+*.pdf
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+*.log
